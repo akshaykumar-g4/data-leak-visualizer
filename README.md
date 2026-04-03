@@ -69,5 +69,4 @@ We are a team dedicated to building intelligent digital infrastructure.
 * **Akshay Kumar Pilli** - Lead Backend Developer / Architecture
 * **Rakesh** - Frontend UI/UX & Dashboard Design
 * **Lokesh** - System Integration & Data Pipeline
-* **Contact:** [Insert Akshay's Email or LinkedIn Here]
-* **Demo Video:** [Insert YouTube/Drive Link to your 2.5 min video here]
+* **Contact:** - pilliakshaykumar2004@gmail.com
